@@ -30,6 +30,26 @@
             "key": "allowlist",
             "name": "<b>Check Allowlist</b><br>Only allow users on the REDCap Allow List to access surveys",
             "type": "checkbox"
+        },
+        {
+            "key": "enforce-user-match",
+            "name": "<b>Enforce Record User Match</b><br>Only allow the SSO user matching the record's User ID Field to access that record's surveys. Other users will be redirected to their Target Survey (if found) or shown the error page.",
+            "type": "checkbox"
+        },
+        {
+            "key": "user-field",
+            "name": "<b>User ID Field</b><br>Field storing each record's SSO username (checked case-insensitively on the only/first event)",
+            "type": "field-list"
+        },
+        {
+            "key": "router-target-instrument",
+            "name": "<b>Target Survey Instrument</b><br>When a user opens the Public Survey URL (or is redirected from another user's survey), look up their record by the User ID Field and send them to this survey",
+            "type": "form-list"
+        },
+        {
+            "key": "error-page-text",
+            "name": "<b>Custom Error Page Content</b><br>Message shown when a user cannot access a survey and has no matching Target Survey. You may use <code>[username]</code> to display the logged-in user. Leave blank for a default message.",
+            "type": "rich-text"
         }
     ],
     "system-settings": [
